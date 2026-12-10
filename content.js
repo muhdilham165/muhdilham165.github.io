@@ -1,0 +1,39 @@
+/*
+ * ===== EDIT THIS FILE ONLY =====
+ * All the text on your portfolio lives here.
+ * Change the words between the quotes '...'. Keep the quotes and commas.
+ */
+window.PORTFOLIO = {
+  name: 'Muhammad Ilham bin Rosli',
+  initials: 'MI',
+  role: 'Bachelor of Technology (Design and Analysis), Year 2',
+  university: 'Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)',
+  intro: "Hi, I'm Ilham. I study design and analysis at UMPSA, with an interest in ergonomics, CAD and simple tools that make engineering work easier.",
+
+  about: [
+    "I'm a second-year Bachelor of Technology (Design and Analysis) student at UMPSA. My coursework covers product design, CAD modelling in CATIA V5 and ergonomic assessment of workplaces.",
+    'This portfolio collects the projects I build along the way, starting with a RULA / REBA calculator for posture assessment.',
+  ],
+
+  skills: [
+    { group: 'Design & analysis', items: ['CATIA V5', 'Human manikin modelling', 'Ergonomic assessment (RULA / REBA)'] },
+    { group: 'Software', items: ['HTML & CSS', 'JavaScript', 'Git & GitHub'] },
+  ],
+
+  projects: [
+    {
+      title: 'RULA / REBA Calculator',
+      description: 'A web calculator for ergonomic posture assessment. Pick a posture for each body part and it shows the RULA or REBA score, risk level and the table-by-table breakdown.',
+      tags: ['Ergonomics', 'JavaScript', 'GitHub Pages'],
+      live: 'https://muhdilham165.github.io/rula-reba-calculator/',
+      code: 'https://github.com/muhdilham165/rula-reba-calculator',
+    },
+    // To add a project, copy the block above (from { to },) and paste it here.
+  ],
+
+  contact: {
+    email: '',          // e.g. 'name@example.com' (leave empty to hide)
+    github: 'https://github.com/muhdilham165',
+    linkedin: '',       // e.g. 'https://www.linkedin.com/in/your-name' (leave empty to hide)
+  },
+};
