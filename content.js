@@ -32,8 +32,8 @@ window.PORTFOLIO = {
   ],
 
   contact: {
-    email: '',          // e.g. 'name@example.com' (leave empty to hide)
+    email: 'ilhamrosli73@gmail.com',   // leave empty '' to hide
     github: 'https://github.com/muhdilham165',
-    linkedin: '',       // e.g. 'https://www.linkedin.com/in/your-name' (leave empty to hide)
+    linkedin: 'https://www.linkedin.com/in/muhammad-ilham-rosli-08a491303/',   // leave empty '' to hide
   },
 };
