@@ -6,12 +6,12 @@
 window.PORTFOLIO = {
   name: 'Muhammad Ilham bin Rosli',
   initials: 'MI',
-  role: 'Bachelor of Technology (Design and Analysis), Year 2',
+  role: 'Bachelor of Mechanical Engineering Technology (Design and Analysis) with Honours, Year 2',
   university: 'Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)',
   intro: "Hi, I'm Ilham. I study design and analysis at UMPSA, with an interest in ergonomics, CAD and simple tools that make engineering work easier.",
 
   about: [
-    "I'm a second-year Bachelor of Technology (Design and Analysis) student at UMPSA. My coursework covers product design, CAD modelling in CATIA V5 and ergonomic assessment of workplaces.",
+    "I'm a second-year Mechanical Engineering Technology (Design and Analysis) student at UMPSA. My coursework covers product design, CAD modelling in CATIA V5 and ergonomic assessment of workplaces.",
     'This portfolio collects the projects I build along the way, starting with a RULA / REBA calculator for posture assessment.',
   ],
 
