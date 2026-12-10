@@ -23,7 +23,7 @@ window.PORTFOLIO = {
   projects: [
     {
       title: 'RULA / REBA Calculator',
-      description: 'A web calculator for ergonomic posture assessment. Pick a posture for each body part and it shows the RULA or REBA score, risk level and the table-by-table breakdown.',
+      description: 'A web calculator for ergonomic posture assessment. Pick a posture for each body part and it shows the RULA or REBA score, risk level and the table-by-table breakdown. Built with the help of an AI coding assistant while learning GitHub.',
       tags: ['Ergonomics', 'JavaScript', 'GitHub Pages'],
       live: 'https://muhdilham165.github.io/rula-reba-calculator/',
       code: 'https://github.com/muhdilham165/rula-reba-calculator',
