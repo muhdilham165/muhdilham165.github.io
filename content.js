@@ -28,6 +28,13 @@ window.PORTFOLIO = {
       live: 'https://muhdilham165.github.io/rula-reba-calculator/',
       code: 'https://github.com/muhdilham165/rula-reba-calculator',
     },
+    {
+      title: 'FEA: Plate with a Central Hole',
+      description: 'My first finite element analysis project. A 5 mm aluminium plate is pulled in tension in Fusion 360, and the peak stress at the hole is compared with theory. After a seven-run mesh convergence study, the result was 5.7% above the hand calculation. I set up the model; an AI coding assistant ran the mesh study and helped with the Python script and write-up.',
+      tags: ['FEA', 'Fusion 360', 'Python'],
+      live: '',
+      code: 'https://github.com/muhdilham165/fea-plate-with-hole',
+    },
     // To add a project, copy the block above (from { to },) and paste it here.
   ],
 
