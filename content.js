@@ -16,8 +16,8 @@ window.PORTFOLIO = {
   ],
 
   skills: [
-    { group: 'Design & analysis', items: ['CATIA V5', 'Human manikin modelling', 'Ergonomic assessment (RULA / REBA)'] },
-    { group: 'Software', items: ['HTML & CSS', 'JavaScript', 'Git & GitHub'] },
+    { group: 'From coursework', items: ['CATIA V5 basics (part & assembly modelling)', 'Human manikin exercises in CATIA V5', 'RULA / REBA posture assessment'] },
+    { group: 'Getting started with', items: ['Git & GitHub'] },
   ],
 
   projects: [
